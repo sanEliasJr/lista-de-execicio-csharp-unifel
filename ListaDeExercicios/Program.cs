@@ -6,11 +6,10 @@ class Program
     static void Main(string[] args)
     {
         Console.WriteLine("Olá, seja bem-vindo à lista de exercícios de C#!");
-        Console.WriteLine("Exercícios 3: ");
+        Console.WriteLine("Exercícios 4: ");
 
-        Exercicio_3 exercicio3 = new Exercicio_3();
+        Exercicio_4 exercicio4 = new Exercicio_4();
 
-        exercicio3.DecomporTempo(10000, out int horas, out int minutos, out int segundosRestantes);
-        Console.WriteLine($"Tempo decomposto: {horas} horas, {minutos} minutos, {segundosRestantes} segundos");
+        exercicio4.ValidarPeso(1000, 900);
     }
 }
