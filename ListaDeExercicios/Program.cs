@@ -5,22 +5,11 @@ class Program
     static void Main(string[] args)
     {
         Console.WriteLine("Olá, seja bem-vindo à lista de exercícios de C#!");
-        Console.WriteLine("Exercícios 1: ");
+        Console.WriteLine("Exercícios 2: ");
 
-        Exercicio_1 exercicio1 = new Exercicio_1();
+        Exercicio_2 exercicio2 = new Exercicio_2();
 
-        string categoria = "Periférico";
-        int quantidadeItens = 24;
-
-        Console.WriteLine($"Categoria: {categoria}, Quantidade de Itens: {quantidadeItens}");
-
-        if (exercicio1.CalcularReposicao(categoria, quantidadeItens)) 
-        {
-            Console.WriteLine("REPOSIÇÃO SOLICITADA");
-        }
-        else
-        {
-            Console.WriteLine("ESTOQUE INTEGRA");
-        }
+        bool resultado = exercicio2.CalcularSoma(0.1, 0.1, 0.1);
+        Console.WriteLine($"Soma é 0.3? {resultado}");
     }
 }
